@@ -51,7 +51,7 @@
       "stories": 0
     }
   },
-  "generation": 70,
+  "generation": 71,
   "posted_stories": {
     "21530860": {
       "topic": "artificial intelligence",
@@ -774,7 +774,7 @@
     },
     "50732864": {
       "topic": "web development",
-      "points_then": 628
+      "points_then": 629
     }
   },
   "history": [
@@ -1120,6 +1120,11 @@
     },
     {
       "date": "2026-12-05",
+      "topics": 10,
+      "top_topic": "artificial intelligence"
+    },
+    {
+      "date": "2026-12-06",
       "topics": 10,
       "top_topic": "artificial intelligence"
     }
