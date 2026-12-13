@@ -51,7 +51,7 @@
       "stories": 0
     }
   },
-  "generation": 79,
+  "generation": 80,
   "posted_stories": {
     "21530860": {
       "topic": "artificial intelligence",
@@ -1165,6 +1165,11 @@
     },
     {
       "date": "2026-12-12",
+      "topics": 10,
+      "top_topic": "artificial intelligence"
+    },
+    {
+      "date": "2026-12-13",
       "topics": 10,
       "top_topic": "artificial intelligence"
     }
