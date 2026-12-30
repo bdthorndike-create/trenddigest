@@ -51,7 +51,7 @@
       "stories": 0
     }
   },
-  "generation": 110,
+  "generation": 111,
   "posted_stories": {
     "21530860": {
       "topic": "artificial intelligence",
@@ -775,6 +775,26 @@
     "50732864": {
       "topic": "web development",
       "points_then": 635
+    },
+    "12786545": {
+      "topic": "cybersecurity",
+      "points_then": 305
+    },
+    "50893491": {
+      "topic": "cybersecurity",
+      "points_then": 303
+    },
+    "42790207": {
+      "topic": "cybersecurity",
+      "points_then": 300
+    },
+    "15707762": {
+      "topic": "cybersecurity",
+      "points_then": 294
+    },
+    "12259176": {
+      "topic": "cybersecurity",
+      "points_then": 281
     }
   },
   "history": [
@@ -1320,6 +1340,11 @@
     },
     {
       "date": "2026-12-29",
+      "topics": 10,
+      "top_topic": "artificial intelligence"
+    },
+    {
+      "date": "2026-12-30",
       "topics": 10,
       "top_topic": "artificial intelligence"
     }
